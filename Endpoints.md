@@ -1,31 +1,30 @@
-Quest Board endpoints
-<p>
-No auth endpoints (temporary)
-</p>
+#Quest Board endpoints
 
-::USERS<br />
-<code>
-GET /user/:id<br />
-GET /users<br />
-POST /user<br />
-PUT /user/:id<br />
-DELETE /user/:id<br />
-</code><br/>
+###No auth endpoints (temporary)
 
-::DUNGEONS<br />
-<code>
-GET /dun/:id<br />
-GET /duns<br />
-POST /dun<br />
-PUT /dun/:id<br />
-DELETE /dun/:id<br />
-</code><br />
+####::Users
+```
+GET /user/:id
+GET /users
+POST /user
+PUT /user/:id
+DELETE /user/:id
+```
 
-::QUESTS<br />
-<code>
-GET /q/:id<br />
-GET /qs<br />
-POST /q<br />
-PUT /q/:id<br />
-DELETE /q/:id<br />
-</code><br />
+####::DUNGEONS
+```
+GET /dun/:id
+GET /duns
+POST /dun
+PUT /dun/:id
+DELETE /dun/:id
+```
+
+####::QUESTS
+```
+GET /q/:id
+GET /qs
+POST /q
+PUT /q/:id
+DELETE /q/:id
+```

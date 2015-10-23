@@ -3,29 +3,29 @@ Quest Board endpoints
 No auth endpoints (temporary)
 </p>
 
-::USERS
+::USERS<br />
 <code>
-GET /user/:id
-GET /users
-POST /user
-PUT /user/:id
-DELETE /user/:id
+GET /user/:id<br />
+GET /users<br />
+POST /user<br />
+PUT /user/:id<br />
+DELETE /user/:id<br />
 </code><br/>
 
-::DUNGEONS
+::DUNGEONS<br />
 <code>
-GET /dun/:id
-GET /duns
-POST /dun
-PUT /dun/:id
-DELETE /dun/:id
+GET /dun/:id<br />
+GET /duns<br />
+POST /dun<br />
+PUT /dun/:id<br />
+DELETE /dun/:id<br />
 </code><br />
 
-::QUESTS
+::QUESTS<br />
 <code>
-GET /q/:id
-GET /qs
-POST /q
-PUT /q/:id
-DELETE /q/:id
+GET /q/:id<br />
+GET /qs<br />
+POST /q<br />
+PUT /q/:id<br />
+DELETE /q/:id<br />
 </code><br />

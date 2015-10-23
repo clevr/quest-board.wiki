@@ -4,27 +4,27 @@
 
 ####::Users
 ```
-GET /u/:id
-GET /us
-POST /u
-PUT /u/:id
-DELETE /u/:id
+GET /user/:id
+GET /users
+POST /user
+PUT /user/:id
+DELETE /user/:id
 ```
 
 ####::Dungeons
 ```
-GET /d/:id
-GET /ds
-POST /d
-PUT /d/:id
-DELETE /d/:id
+GET /dungeon/:id
+GET /dungeons
+POST /dungeon
+PUT /dungeon/:id
+DELETE /dungeon/:id
 ```
 
 ####::Quests
 ```
-GET /q/:id
-GET /qs
-POST /q
-PUT /q/:id
-DELETE /q/:id
+GET /quest/:id
+GET /quests
+POST /quest
+PUT /quest/:id
+DELETE /quest/:id
 ```

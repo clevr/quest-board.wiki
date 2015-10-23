@@ -4,23 +4,23 @@
 
 ####::Users
 ```
-GET /user/:id
-GET /users
-POST /user
-PUT /user/:id
-DELETE /user/:id
+GET /u/:id
+GET /us
+POST /u
+PUT /u/:id
+DELETE /u/:id
 ```
 
-####::DUNGEONS
+####::Dungeons
 ```
-GET /dun/:id
-GET /duns
-POST /dun
-PUT /dun/:id
-DELETE /dun/:id
+GET /d/:id
+GET /ds
+POST /d
+PUT /d/:id
+DELETE /d/:id
 ```
 
-####::QUESTS
+####::Quests
 ```
 GET /q/:id
 GET /qs

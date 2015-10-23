@@ -1,7 +1,7 @@
 Quest Board endpoints
-
+<p>
 No auth endpoints (temporary)
-
+</p>
 ::USERS
 GET /user/:id
 GET /users
